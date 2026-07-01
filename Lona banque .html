@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunoa • 1 Compte + 1 Carte + 1 IBAN en 5 minutes | Banque Digitale Européenne</title>
+    <meta name="description" content="Ouvrez votre compte Lunoa en 5 minutes. 1 compte + 1 carte Mastercard + 1 IBAN européen. Aucune condition de revenu, pas de vérification de crédit. Ouvert à 198 nationalités.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Space+Grotesk:wght@500;600&amp;display=swap');
+        
+        :root {
+            --primary: #0F172A;
+            --accent: #0EA5E9;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+            font-weight: 600;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F172A 0%, #1E2937 100%);
+        }
+
+        .section-header {
+            font-size: 2.25rem;
+            line-height: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+        }
+
+        .nav-link {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #0EA5E9;
+        }
+
+        .fintech-card {
+            transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1), 
+                        box-shadow 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .fintech-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .price-tag {
+            font-size: 1.875rem;
+            line-height: 2.25rem;
+            font-weight: 700;
+        }
+
+        .stat-number {
+            font-variant-numeric: tabular-nums;
+        }
+
+        .modern-shadow {
+            box-shadow: 0 10px 15px -3px rgb(15 23 42 / 0.1), 
+                       0 4px 6px -4px rgb(15 23 42 / 0.1);
+        }
+
+        .bank-gradient {
+            background: linear-gradient(to right, #0F172A, #1E2937);
+        }
+
+        .currency-pill {
+            background: #F1E7FF;
+            color: #581C87;
+            font-weight: 600;
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #E0F2FE 0%, #F0F9FF 100%);
+            color: #0EA5E9;
+        }
+
+        .nav-active {
+            color: #0EA5E9;
+            font-weight: 600;
+        }
+
+        .lunoa-btn {
+            transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+            font-weight: 600;
+        }
+        
+        .lunoa-btn-primary {
+            background: #0EA5E9;
+            color: white;
+        }
+        
+        .lunoa-btn-primary:hover {
+            background: #0284C8;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgb(14 165 233 / 0.3);
+        }
+
+        .lunoa-btn-secondary {
+            background: white;
+            color: #0F172A;
+            border: 2px solid #E2E8F0;
+        }
+        
+        .lunoa-btn-secondary:hover {
+            background: #F8FAFC;
+            border-color: #CBD5E1;
+        }
+
+        .metal-card {
+            background: linear-gradient(145deg, #1E2937 0%, #0F172A 100%);
+            color: white;
+            border: 1px solid #334155;
+        }
+
+        .app-phone {
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
+            border: 12px solid #0F172A;
+            border-radius: 3rem;
+        }
+
+        .metric {
+            transition: all 0.4s ease;
+        }
+
+        .glass {
+            background: rgba(255,255,255, 0.95);
+            backdrop-filter: blur(20px);
+        }
+
+        .step-number {
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            background: #0EA5E9;
+            color: white;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="px-8 py-5 flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-11 h-11 bg-gradient-to-br from-sky-500 to-teal-500 rounded-2xl flex items-center justify-center shadow-inner">
+                        <span class="text-white text-3xl font-black tracking-tighter">L</span>
+                    </div>
+                    <div>
+                        <span class="font-display text-3xl font-semibold tracking-tighter">Lunoa</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden lg:flex items-center gap-x-8 text-sm font-medium">
+                    <a href="#what-is" class="nav-link text-slate-600 hover:text-slate-900">Qu'est-ce que Lunoa ?</a>
+                    <a href="#cards" class="nav-link text-slate-600 hover:text-slate-900">Cartes</a>
+                    <a href="#services" class="nav-link text-slate-600 hover:text-slate-900">Services</a>
+                    <a href="#how" class="nav-link text-slate-600 hover:text-slate-900">Comment ça marche</a>
+                    <a href="#app" class="nav-link text-slate-600 hover:text-slate-900">L'application</a>
+                    <a href="#support" class="nav-link text-slate-600 hover:text-slate-900">Support</a>
+                </div>
+
+                <!-- Right side -->
+                <div class="flex items-center gap-x-3">
+                    <!-- Language -->
+                    <div class="hidden md:flex items-center bg-slate-100 rounded-full p-1 text-xs font-semibold">
+                        <button onclick="switchLanguage('fr')" 
+                                class="px-3 py-1 rounded-full bg-white shadow text-sky-600">FR</button>
+                        <button onclick="switchLanguage('en')" 
+                                class="px-3 py-1 rounded-full text-slate-500 hover:text-slate-700">EN</button>
+                    </div>
+
+                    <!-- Login -->
+                    <button onclick="showLoginModal()"
+                            class="hidden md:block px-5 py-2.5 text-sm font-semibold text-slate-700 hover:text-slate-900 transition-colors">
+                        <i class="fa-solid fa-user mr-2"></i> Connexion
+                    </button>
+
+                    <!-- CTA -->
+                    <button onclick="showAccountModal()"
+                            class="lunoa-btn lunoa-btn-primary px-6 py-3 rounded-2xl text-sm font-semibold shadow-lg flex items-center gap-x-2">
+                        <span>Ouvrir un compte</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                    <!-- Mobile menu -->
+                    <button id="mobile-menu-btn"
+                            class="lg:hidden w-11 h-11 flex items-center justify-center text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-2xl transition-colors"
+                            onclick="toggleMobileMenu()">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div id="mobile-menu" class="hidden lg:hidden fixed inset-0 bg-black/60 z-[60]" onclick="toggleMobileMenu()">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-72 h-full p-6 shadow-2xl">
+            <div class="flex justify-between items-center mb-8">
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 bg-gradient-to-br from-sky-500 to-teal-500 rounded-2xl flex items-center justify-center">
+                        <span class="text-white text-2xl font-black">L</span>
+                    </div>
+                    <span class="font-display text-2xl font-semibold">Lunoa</span>
+                </div>
+                <button onclick="toggleMobileMenu()" class="text-3xl text-slate-400 hover:text-slate-600">&times;</button>
+            </div>
+            
+            <div class="flex flex-col gap-y-1 text-base font-medium">
+                <a href="#what-is" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">Qu'est-ce que Lunoa ?</a>
+                <a href="#cards" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">Nos cartes</a>
+                <a href="#services" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">Services</a>
+                <a href="#how" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">Comment ça marche</a>
+                <a href="#app" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">L'application</a>
+                <a href="#support" class="py-3 px-4 hover:bg-slate-100 rounded-2xl" onclick="toggleMobileMenu()">Support</a>
+            </div>
+            
+            <div class="mt-8 pt-6 border-t">
+                <button onclick="showAccountModal(); toggleMobileMenu()" 
+                        class="w-full lunoa-btn lunoa-btn-primary py-3.5 rounded-2xl font-semibold mb-3">
+                    Ouvrir un compte
+                </button>
+                <button onclick="showLoginModal(); toggleMobileMenu()" 
+                        class="w-full py-3.5 rounded-2xl font-semibold border border-slate-300">
+                    Se connecter
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero-gradient text-white pt-16 pb-20">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="max-w-4xl">
+                <!-- Trust badge -->
+                <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full mb-6 text-sm">
+                    <div class="flex -space-x-1">
+                        <div class="w-5 h-5 bg-emerald-400 rounded-full ring-2 ring-white/30"></div>
+                        <div class="w-5 h-5 bg-sky-400 rounded-full ring-2 ring-white/30"></div>
+                    </div>
+                    <span class="font-medium">Plus de <span class="font-semibold">4 millions</span> de comptes ouverts</span>
+                </div>
+
+                <h1 class="font-display text-6xl lg:text-7xl leading-[1.05] tracking-tighter font-semibold mb-6">
+                    1 COMPTE + 1 CARTE<br>
+                    + 1 IBAN<br>
+                    <span class="text-sky-400">EN 5 MINUTES</span>
+                </h1>
+                
+                <p class="max-w-lg text-xl text-slate-300 mb-8">
+                    Aucune condition de revenu • Pas de vérification de crédit • 
+                    Ouvert à <span class="font-semibold text-white">198 nationalités</span>
+                </p>
+
+                <!-- Currencies -->
+                <div class="flex flex-wrap gap-2 mb-10">
+                    <div class="currency-pill">EUR</div>
+                    <div class="currency-pill">GBP</div>
+                    <div class="currency-pill">CHF</div>
+                    <div class="currency-pill">SEK</div>
+                    <div class="currency-pill">NOK</div>
+                    <div class="currency-pill">PLN</div>
+                    <div class="currency-pill">DKK</div>
+                    <div class="currency-pill">CZK</div>
+                    <div class="px-3 py-1 text-xs font-semibold text-white/70">+ d'autres devises</div>
+                </div>
+
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="showAccountModal()"
+                            class="lunoa-btn lunoa-btn-primary px-10 py-4 text-lg rounded-3xl flex items-center justify-center gap-x-3 shadow-xl">
+                        <span>Ouvrir mon compte gratuitement</span>
+                    </button>
+                    
+                    <button onclick="document.getElementById('cards').scrollIntoView({ behavior: 'smooth' })"
+                            class="lunoa-btn lunoa-btn-secondary px-8 py-4 text-lg rounded-3xl flex items-center justify-center gap-x-2 font-semibold">
+                        <span>Comparer les cartes</span>
+                    </button>
+                </div>
+                
+                <div class="mt-6 text-sm text-slate-400 flex items-center gap-x-2">
+                    <i class="fa-solid fa-check-circle text-emerald-400"></i>
+                    <span>Compte ouvert en moins de 5 minutes • Carte virtuelle immédiate</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STATS BAR -->
+    <div class="bg-white border-b border-slate-100 py-5">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-6 text-center">
+                <div>
+                    <div class="text-3xl font-semibold text-slate-900">4M+</div>
+                    <div class="text-sm text-slate-500 mt-0.5">Comptes ouverts</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-semibold text-slate-900">8 000+</div>
+                    <div class="text-sm text-slate-500 mt-0.5">Points partenaires en Europe</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-semibold text-slate-900">198</div>
+                    <div class="text-sm text-slate-500 mt-0.5">Nationalités acceptées</div>
+                </div>
+                <div>
+                    <div class="text-3xl font-semibold text-slate-900">4.7</div>
+                    <div class="text-sm text-slate-500 mt-0.5">Note moyenne sur l'App Store</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHAT IS LUNOA -->
+    <section id="what-is" class="max-w-screen-2xl mx-auto px-8 py-20">
+        <div class="grid lg:grid-cols-12 gap-x-12 items-center">
+            <div class="lg:col-span-7">
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-600 mb-3">BANQUE DIGITALE EUROPÉENNE</div>
+                <h2 class="section-header tracking-tighter mb-6">Qu'est-ce que Lunoa&nbsp;?</h2>
+                
+                <div class="prose prose-lg text-slate-600 max-w-xl">
+                    <p class="text-[17px]">Un compte ouvert à plus de <strong class="text-slate-900">198 nationalités</strong> à travers l'Europe — <strong class="text-slate-900">sans condition de revenu, sans vérification de crédit</strong>.</p>
+                    
+                    <p class="text-[17px] mt-4">Une Mastercard + un IBAN européen <strong class="text-slate-900">disponibles immédiatement</strong> dans plusieurs devises. Plus de <strong class="text-slate-900">8 000 points partenaires</strong> à travers l'Europe pour gérer votre argent, vos dépôts et récupérer votre carte.</p>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-5 mt-10 lg:mt-0">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 modern-shadow">
+                        <div class="feature-icon mb-4"><i class="fa-solid fa-globe fa-lg"></i></div>
+                        <div class="font-semibold text-lg">198 nationalités</div>
+                        <div class="text-sm text-slate-500 mt-1">Ouvert à tous, sans exception</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 modern-shadow">
+                        <div class="feature-icon mb-4"><i class="fa-solid fa-credit-card fa-lg"></i></div>
+                        <div class="font-semibold text-lg">IBAN + Mastercard</div>
+                        <div class="text-sm text-slate-500 mt-1">Immédiatement disponibles</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 modern-shadow">
+                        <div class="feature-icon mb-4"><i class="fa-solid fa-wallet fa-lg"></i></div>
+                        <div class="font-semibold text-lg">Multi-devises</div>
+                        <div class="text-sm text-slate-500 mt-1">EUR, GBP, CHF, SEK...</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-100 modern-shadow">
+                        <div class="feature-icon mb-4"><i class="fa-solid fa-map-marker-alt fa-lg"></i></div>
+                        <div class="font-semibold text-lg">8 000+ points</div>
+                        <div class="text-sm text-slate-500 mt-1">Dépôts &amp; retraits partout</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CARDS SECTION -->
+    <section id="cards" class="bg-white py-16 border-y border-slate-100">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-10">
+                <div>
+                    <div class="uppercase text-xs tracking-[2px] font-semibold text-sky-600">POUR CHAQUE PROFIL</div>
+                    <h2 class="section-header tracking-tighter mt-1">Pour chaque budget,<br>chaque besoin</h2>
+                </div>
+                <a href="#cards" onclick="document.getElementById('cards-comparison').scrollIntoView({behavior:'smooth'})" 
+                   class="mt-4 md:mt-0 inline-flex items-center text-sky-600 hover:text-sky-700 font-semibold text-sm group">
+                    Voir toutes les cartes 
+                    <i class="fa-solid fa-arrow-right ml-2 group-hover:translate-x-1 transition"></i>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6" id="cards-comparison">
+                
+                <!-- Classic -->
+                <div class="fintech-card bg-white border border-slate-200 rounded-3xl p-7 flex flex-col">
+                    <div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="px-3 py-1 text-xs font-bold tracking-wider bg-emerald-100 text-emerald-700 rounded-full">CLASSIQUE</span>
+                                <h3 class="font-display text-2xl font-semibold mt-4">Lunoa Classic</h3>
+                            </div>
+                            <i class="fa-solid fa-credit-card text-4xl text-emerald-500/70"></i>
+                        </div>
+                        <div class="mt-6">
+                            <span class="price-tag">25 €</span>
+                            <span class="text-slate-500">/ an</span>
+                        </div>
+                        <p class="mt-1 text-sm text-slate-500">La carte que vous pouvez récupérer en 5 minutes chez un partenaire.</p>
+                    </div>
+                    
+                    <div class="mt-auto pt-8">
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Mastercard internationale</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>IBAN européen immédiat</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>3 retraits gratuits/mois</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Application mobile complète</span></li>
+                        </ul>
+                        
+                        <button onclick="selectCard('Classic', 25)" 
+                                class="w-full py-3.5 rounded-2xl border border-emerald-600 text-emerald-700 hover:bg-emerald-50 font-semibold transition text-sm">
+                            Choisir Classic
+                        </button>
+                    </div>
+                </div>
+
+                <!-- My Lunoa -->
+                <div class="fintech-card bg-white border border-slate-200 rounded-3xl p-7 flex flex-col">
+                    <div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="px-3 py-1 text-xs font-bold tracking-wider bg-violet-100 text-violet-700 rounded-full">PERSONNALISÉE</span>
+                                <h3 class="font-display text-2xl font-semibold mt-4">My Lunoa</h3>
+                            </div>
+                            <i class="fa-solid fa-palette text-4xl text-violet-500/70"></i>
+                        </div>
+                        <div class="mt-6">
+                            <span class="price-tag">35 €</span>
+                            <span class="text-slate-500">/ an</span>
+                        </div>
+                        <p class="mt-1 text-sm text-slate-500">La carte qui vous ressemble. Design 100% personnalisé.</p>
+                    </div>
+                    
+                    <div class="mt-auto pt-8">
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Tout ce que contient Classic</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Design personnalisé unique</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Photo ou illustration au choix</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Livraison prioritaire</span></li>
+                        </ul>
+                        
+                        <button onclick="selectCard('My Lunoa', 35)" 
+                                class="w-full py-3.5 rounded-2xl border border-violet-600 text-violet-700 hover:bg-violet-50 font-semibold transition text-sm">
+                            Personnaliser ma carte
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Chrome -->
+                <div class="fintech-card bg-white border border-slate-200 rounded-3xl p-7 flex flex-col">
+                    <div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="px-3 py-1 text-xs font-bold tracking-wider bg-amber-100 text-amber-700 rounded-full">VOYAGE</span>
+                                <h3 class="font-display text-2xl font-semibold mt-4">Lunoa Chrome</h3>
+                            </div>
+                            <i class="fa-solid fa-plane text-4xl text-amber-500/70"></i>
+                        </div>
+                        <div class="mt-6">
+                            <span class="price-tag">55 €</span>
+                            <span class="text-slate-500">/ an</span>
+                        </div>
+                        <p class="mt-1 text-sm text-slate-500">La carte qui vous protège partout. Assurance voyage incluse.</p>
+                    </div>
+                    
+                    <div class="mt-auto pt-8">
+                        <ul class="space-y-3 text-sm mb-8">
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Tout ce que contient Classic</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Assurance voyage complète</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Frais de change réduits (210+ pays)</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-500"></i> <span>Assistance médicale 24/7</span></li>
+                        </ul>
+                        
+                        <button onclick="selectCard('Chrome', 55)" 
+                                class="w-full py-3.5 rounded-2xl border border-amber-600 text-amber-700 hover:bg-amber-50 font-semibold transition text-sm">
+                            Choisir Chrome
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Metal -->
+                <div class="fintech-card metal-card rounded-3xl p-7 flex flex-col text-white">
+                    <div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <span class="px-3 py-1 text-xs font-bold tracking-wider bg-white/20 text-white rounded-full">ULTIME</span>
+                                <h3 class="font-display text-2xl font-semibold mt-4">Lunoa Metal</h3>
+                            </div>
+                            <i class="fa-solid fa-gem text-4xl text-white/70"></i>
+                        </div>
+                        <div class="mt-6">
+                            <span class="price-tag">105 €</span>
+                            <span class="text-white/60">/ an</span>
+                        </div>
+                        <p class="mt-1 text-sm text-white/80">La carte ultime. Zéro frais de change. Conciergerie incluse.</p>
+                    </div>
+                    
+                    <div class="mt-auto pt-8">
+                        <ul class="space-y-3 text-sm mb-8 text-white/90">
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-400"></i> <span>Zéro frais de change dans le monde</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-400"></i> <span>Assurances premium maximales</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-400"></i> <span>Conciergerie personnelle 24/7</span></li>
+                            <li class="flex items-center gap-x-3"><i class="fa-solid fa-check text-emerald-400"></i> <span>Carte en métal gravée</span></li>
+                        </ul>
+                        
+                        <button onclick="selectCard('Metal', 105)" 
+                                class="w-full py-3.5 rounded-2xl bg-white text-slate-900 hover:bg-slate-100 font-semibold transition text-sm">
+                            Choisir Metal
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AVAILABLE IN EUROPE -->
+    <section class="max-w-screen-2xl mx-auto px-8 py-16">
+        <div class="text-center mb-10">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-600">DISPONIBLE PARTOUT</div>
+            <h2 class="section-header tracking-tighter mt-2">Disponible dans toute l'Europe</h2>
+            <p class="mt-3 text-lg text-slate-600 max-w-md mx-auto">Un seul compte. Plusieurs devises. Accepté dans le monde entier.</p>
+        </div>
+        
+        <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇪🇺</span> <span>Espace Économique Européen</span>
+            </div>
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇬🇧</span> <span>Royaume-Uni</span>
+            </div>
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇨🇭</span> <span>Suisse</span>
+            </div>
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇳🇴</span> <span>Norvège</span>
+            </div>
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇸🇪</span> <span>Suède</span>
+            </div>
+            <div class="px-5 py-2.5 bg-white border border-slate-200 rounded-3xl flex items-center gap-x-3 text-sm font-medium shadow-sm">
+                <span class="text-xl">🇵🇱</span> <span>Pologne</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="bg-slate-900 text-white py-16">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="mb-10">
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-400">TOUT CE QU'IL VOUS FAUT</div>
+                <h2 class="section-header tracking-tighter mt-1 text-white">Une gamme complète de services</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="bg-slate-800/70 p-7 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-money-bill-wave text-3xl text-emerald-400 mb-5"></i>
+                    <h4 class="font-semibold text-xl mb-2">Dépôts &amp; retraits d'espèces</h4>
+                    <p class="text-slate-300 text-sm">Aux distributeurs et points partenaires partout en Europe.</p>
+                    <a href="#" class="inline-block mt-4 text-sm text-sky-400 hover:text-sky-300 font-medium">Comment ça marche →</a>
+                </div>
+                
+                <div class="bg-slate-800/70 p-7 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-camera text-3xl text-emerald-400 mb-5"></i>
+                    <h4 class="font-semibold text-xl mb-2">Dépôt de chèques par photo</h4>
+                    <p class="text-slate-300 text-sm">Scannez votre chèque depuis l'application Lunoa. Simple et rapide.</p>
+                    <a href="#" class="inline-block mt-4 text-sm text-sky-400 hover:text-sky-300 font-medium">Comment ça marche →</a>
+                </div>
+                
+                <div class="bg-slate-800/70 p-7 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-store text-3xl text-emerald-400 mb-5"></i>
+                    <h4 class="font-semibold text-xl mb-2">Réseau de 8 000+ partenaires</h4>
+                    <p class="text-slate-300 text-sm">Retrouvez un point partenaire près de chez vous pour tous vos besoins bancaires.</p>
+                    <a href="#" onclick="showLocationsModal()" class="inline-block mt-4 text-sm text-sky-400 hover:text-sky-300 font-medium">Trouver un point →</a>
+                </div>
+                
+                <div class="bg-slate-800/70 p-7 rounded-3xl border border-slate-700">
+                    <i class="fa-solid fa-globe text-3xl text-emerald-400 mb-5"></i>
+                    <h4 class="font-semibold text-xl mb-2">Virements internationaux</h4>
+                    <p class="text-slate-300 text-sm">Envoyez de l'argent dans le monde entier : SEPA, Faster Payments et virements SWIFT.</p>
+                    <a href="#" class="inline-block mt-4 text-sm text-sky-400 hover:text-sky-300 font-medium">En savoir plus →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how" class="max-w-screen-2xl mx-auto px-8 py-20">
+        <div class="text-center mb-12">
+            <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-600">SIMPLE ET RAPIDE</div>
+            <h2 class="section-header tracking-tighter mt-2">Un compte en 5 min,<br>une carte prête à récupérer</h2>
+        </div>
+        
+        <div class="max-w-4xl mx-auto">
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Step 1 -->
+                <div class="flex gap-6">
+                    <div>
+                        <div class="step-number">1</div>
+                    </div>
+                    <div class="pt-1">
+                        <h3 class="font-semibold text-2xl tracking-tight">J'ouvre mon compte en ligne</h3>
+                        <p class="mt-3 text-slate-600">Depuis n'importe quel appareil. Moins de 5 minutes. Aucune paperasse compliquée.</p>
+                        <div class="mt-4 flex items-center text-sm text-emerald-600 font-medium">
+                            <i class="fa-solid fa-check-double mr-2"></i> 
+                            <span>Compte + IBAN + Carte virtuelle immédiats</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="flex gap-6">
+                    <div>
+                        <div class="step-number">2</div>
+                    </div>
+                    <div class="pt-1">
+                        <h3 class="font-semibold text-2xl tracking-tight">Je récupère ma carte</h3>
+                        <p class="mt-3 text-slate-600">Directement chez l'un de nos 8 000 points partenaires en Europe. Ou livraison à domicile.</p>
+                        <div class="mt-4 text-sm">
+                            <span class="font-medium">Temps moyen :</span> <span class="font-mono text-emerald-600">4 min 47 s</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Big stats -->
+        <div class="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+            <div class="bg-white border border-slate-100 p-8 rounded-3xl text-center modern-shadow">
+                <div class="text-5xl font-semibold text-slate-900">4 287 391</div>
+                <div class="mt-1 text-sm uppercase tracking-widest text-slate-500">Comptes ouverts</div>
+            </div>
+            <div class="bg-white border border-slate-100 p-8 rounded-3xl text-center modern-shadow">
+                <div class="text-5xl font-semibold text-slate-900">8 214</div>
+                <div class="mt-1 text-sm uppercase tracking-widest text-slate-500">Points partenaires actifs</div>
+            </div>
+            <div class="bg-white border border-slate-100 p-8 rounded-3xl text-center modern-shadow">
+                <div class="text-5xl font-semibold text-slate-900">198</div>
+                <div class="mt-1 text-sm uppercase tracking-widest text-slate-500">Nationalités représentées</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- THE APP -->
+    <section id="app" class="bg-white border-y border-slate-100 py-16">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid lg:grid-cols-12 gap-x-16 items-center">
+                <div class="lg:col-span-7">
+                    <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-600">EXPÉRIENCE MOBILE</div>
+                    <h2 class="section-header tracking-tighter mt-2">L'application Lunoa<br>100% simple et utile</h2>
+                    
+                    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5 text-[15px]">
+                        <div class="flex gap-x-4">
+                            <i class="fa-solid fa-chart-line text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Solde en temps réel et notifications push</div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fa-solid fa-bolt text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Virements instantanés SEPA &amp; Faster Payments</div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fa-solid fa-camera text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Dépôt de chèque par simple photo</div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fa-brands fa-apple-pay text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Apple Pay &amp; Google Pay intégrés</div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fa-solid fa-globe text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Vue multi-devises intelligente</div>
+                        </div>
+                        <div class="flex gap-x-4">
+                            <i class="fa-solid fa-shield-halved text-xl text-sky-500 mt-0.5 w-6"></i>
+                            <div>Sécurité biométrique et 3D Secure</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 flex items-center gap-x-8">
+                        <div>
+                            <div class="flex items-center">
+                                <span class="text-yellow-400">★★★★</span><span class="text-yellow-400">½</span>
+                                <span class="ml-2 font-semibold">4.7</span>
+                            </div>
+                            <div class="text-xs text-slate-500">App Store • 124k avis</div>
+                        </div>
+                        <div>
+                            <div class="flex items-center">
+                                <span class="text-yellow-400">★★★★</span><span class="text-yellow-400">½</span>
+                                <span class="ml-2 font-semibold">4.6</span>
+                            </div>
+                            <div class="text-xs text-slate-500">Google Play • 98k avis</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Phone mockup -->
+                <div class="lg:col-span-5 mt-10 lg:mt-0 flex justify-center">
+                    <div class="app-phone w-[280px] h-[560px] bg-slate-900 rounded-[3rem] p-3 shadow-2xl relative overflow-hidden">
+                        <div class="bg-white h-full w-full rounded-[2.3rem] overflow-hidden flex flex-col">
+                            <!-- Phone status bar -->
+                            <div class="h-8 bg-slate-900 flex items-center px-6 text-[10px] text-white justify-between">
+                                <span>9:41</span>
+                                <span class="flex items-center gap-x-1"><i class="fa-solid fa-signal text-xs"></i> <i class="fa-solid fa-wifi text-xs"></i> 87%</span>
+                            </div>
+                            
+                            <!-- App header -->
+                            <div class="px-5 pt-4 pb-2 flex justify-between items-center border-b">
+                                <div>
+                                    <span class="font-semibold text-lg">Bonjour, Laura</span>
+                                </div>
+                                <div class="w-8 h-8 bg-slate-200 rounded-full"></div>
+                            </div>
+                            
+                            <div class="p-5">
+                                <!-- Balance -->
+                                <div class="mb-6">
+                                    <div class="text-xs text-slate-500">SOLDE TOTAL</div>
+                                    <div class="text-4xl font-semibold tracking-tighter">€ 4 872,45</div>
+                                    <div class="text-emerald-600 text-xs flex items-center gap-x-1 mt-0.5">
+                                        <i class="fa-solid fa-arrow-trend-up"></i> <span>+€312 ce mois</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="grid grid-cols-3 gap-2 text-center text-xs">
+                                    <div class="bg-slate-100 rounded-2xl py-3">
+                                        <div class="font-medium">Virements</div>
+                                    </div>
+                                    <div class="bg-slate-100 rounded-2xl py-3">
+                                        <div class="font-medium">Cartes</div>
+                                    </div>
+                                    <div class="bg-slate-100 rounded-2xl py-3">
+                                        <div class="font-medium">Épargne</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="px-5 text-[10px] text-slate-400 mt-auto pb-4">Dernière activité : Virement reçu • 14:32</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section id="support" class="max-w-screen-2xl mx-auto px-8 py-20">
+        <div class="grid lg:grid-cols-12 gap-x-12 items-center">
+            <div class="lg:col-span-5">
+                <div class="uppercase tracking-[2px] text-xs font-semibold text-sky-600">NOUS SOMMES LÀ POUR VOUS</div>
+                <h2 class="section-header tracking-tighter mt-2">Toujours là pour vous</h2>
+                
+                <div class="mt-8 space-y-6">
+                    <div>
+                        <div class="font-semibold mb-1 flex items-center gap-x-2">
+                            <i class="fa-solid fa-robot text-sky-500"></i> 
+                            <span>FAQ &amp; Chatbot IA</span>
+                        </div>
+                        <p class="text-sm text-slate-600">Réponses instantanées dans votre langue. Base de connaissances multilingue disponible 24/7.</p>
+                        <a href="#" class="text-sm text-sky-600 font-medium inline-flex items-center mt-1">Accéder à la FAQ →</a>
+                    </div>
+                    
+                    <div>
+                        <div class="font-semibold mb-1">Notre équipe support vous répond</div>
+                        <div class="text-sm text-slate-600 space-y-1">
+                            <div><strong>Téléphone :</strong> Lun–Ven 8h30–19h00 • Sam 9h00–18h00</div>
+                            <div><strong>Email :</strong> <a href="mailto:contact@lunoa-bank.com" class="text-sky-600">contact@lunoa-bank.com</a></div>
+                            <div><strong>Réseaux sociaux :</strong> Facebook &amp; Instagram • Lun–Ven 8h30–19h00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="lg:col-span-7 mt-10 lg:mt-0">
+                <div class="bg-white border border-slate-100 p-8 rounded-3xl modern-shadow">
+                    <div class="flex items-center justify-between mb-6">
+                        <div>
+                            <span class="font-semibold">Vous avez une question ?</span>
+                            <p class="text-sm text-slate-500">Notre équipe vous répond en moins de 2 heures en moyenne.</p>
+                        </div>
+                        <button onclick="showContactModal()"
+                                class="px-6 py-3 bg-slate-900 hover:bg-black transition text-white text-sm font-semibold rounded-2xl flex-shrink-0">
+                            Nous contacter
+                        </button>
+                    </div>
+                    
+                    <div class="text-xs text-slate-400 flex items-center gap-x-2">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Support disponible en français, anglais, espagnol, allemand, italien et portugais</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="bg-gradient-to-r from-sky-600 to-teal-600 py-12">
+        <div class="max-w-screen-2xl mx-auto px-8 text-center text-white">
+            <h2 class="font-display text-4xl tracking-tighter font-semibold">Prêt à ouvrir votre compte Lunoa ?</h2>
+            <p class="mt-3 text-lg text-white/90 max-w-md mx-auto">Rejoignez plus de 4 millions de personnes qui ont déjà fait confiance à Lunoa.</p>
+            
+            <button onclick="showAccountModal()"
+                    class="mt-8 inline-block bg-white text-sky-700 hover:bg-slate-100 font-semibold px-10 py-4 rounded-3xl text-lg transition shadow-xl">
+                Ouvrir mon compte en 5 minutes
+            </button>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-sm">
+        <div class="max-w-screen-2xl mx-auto px-8 grid grid-cols-2 md:grid-cols-5 gap-y-10">
+            <div class="col-span-2 md:col-span-1">
+                <div class="flex items-center gap-x-2 mb-4">
+                    <div class="w-8 h-8 bg-white/10 rounded-2xl flex items-center justify-center">
+                        <span class="text-white font-black text-xl">L</span>
+                    </div>
+                    <span class="text-white font-semibold text-xl tracking-tight">Lunoa</span>
+                </div>
+                <div class="text-xs">Banque digitale européenne.<br>IBAN européen • Mastercard</div>
+            </div>
+            
+            <div>
+                <div class="font-semibold text-white mb-3 text-xs tracking-wider">PRODUITS</div>
+                <div class="space-y-1.5 text-xs">
+                    <div>Comptes</div>
+                    <div>Cartes bancaires</div>
+                    <div>Épargne</div>
+                    <div>Assurances</div>
+                </div>
+            </div>
+            
+            <div>
+                <div class="font-semibold text-white mb-3 text-xs tracking-wider">ENTREPRISE</div>
+                <div class="space-y-1.5 text-xs">
+                    <div>À propos de Lunoa</div>
+                    <div>Carrières</div>
+                    <div>Presse</div>
+                    <div>Partenaires</div>
+                </div>
+            </div>
+            
+            <div>
+                <div class="font-semibold text-white mb-3 text-xs tracking-wider">RESSOURCES</div>
+                <div class="space-y-1.5 text-xs">
+                    <div>Centre d'aide</div>
+                    <div>Blog</div>
+                    <div>Communauté</div>
+                    <div>Statuts &amp; Conditions</div>
+                </div>
+            </div>
+            
+            <div class="col-span-2 md:col-span-1 text-xs">
+                <div class="font-semibold text-white mb-3 text-xs tracking-wider">LÉGAL</div>
+                <div class="space-y-1">Mentions légales • Confidentialité • Cookies</div>
+                <div class="mt-6 text-[10px]">© 2026 Lunoa Bank. Tous droits réservés.<br>Entité réglementée au sein de l'UE.</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ACCOUNT OPENING MODAL -->
+    <div id="account-modal" onclick="if (event.target.id === 'account-modal') hideAccountModal()" class="hidden fixed inset-0 bg-black/70 z-[70] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-lg rounded-3xl shadow-2xl overflow-hidden">
+            
+            <!-- Modal Header -->
+            <div class="px-8 pt-7 pb-5 flex items-center justify-between border-b">
+                <div>
+                    <span class="font-display text-2xl font-semibold">Ouvrir un compte Lunoa</span>
+                    <div class="text-emerald-600 text-xs font-medium flex items-center gap-x-1 mt-0.5">
+                        <i class="fa-solid fa-clock"></i> <span>Environ 5 minutes</span>
+                    </div>
+                </div>
+                <button onclick="hideAccountModal()" class="text-3xl leading-none text-slate-300 hover:text-slate-500">&times;</button>
+            </div>
+            
+            <div id="modal-step-1">
+                <div class="p-8">
+                    <div class="space-y-5">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">PRÉNOM</label>
+                                <input id="firstname" type="text" value="Laura" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">NOM</label>
+                                <input id="lastname" type="text" value="Kouamé" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">ADRESSE EMAIL</label>
+                            <input id="email" type="email" value="laura.kouame@email.com" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">TÉLÉPHONE</label>
+                                <input id="phone" type="tel" value="+229 67 12 34 56" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">NATIONALITÉ</label>
+                                <select id="nationality" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                                    <option value="Bénin">Bénin</option>
+                                    <option value="France">France</option>
+                                    <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                                    <option value="Sénégal">Sénégal</option>
+                                    <option value="Cameroun">Cameroun</option>
+                                    <option value="Autre">Autre nationalité européenne</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs font-semibold tracking-wider text-slate-500 mb-1.5">CARTE SOUHAITÉE</label>
+                            <select id="card-type" class="w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:border-sky-400">
+                                <option value="Classic">Lunoa Classic — 25 € / an</option>
+                                <option value="My Lunoa">My Lunoa (personnalisée) — 35 € / an</option>
+                                <option value="Chrome">Lunoa Chrome — 55 € / an</option>
+                                <option value="Metal">Lunoa Metal — 105 € / an</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="px-8 pb-8 pt-2 flex gap-x-3">
+                    <button onclick="hideAccountModal()" 
+                            class="flex-1 py-4 text-sm font-semibold rounded-2xl border border-slate-300 hover:bg-slate-50 transition">Annuler</button>
+                    <button onclick="submitAccountForm()" 
+                            class="flex-1 py-4 bg-sky-600 hover:bg-sky-700 transition text-white text-sm font-semibold rounded-2xl">Continuer →</button>
+                </div>
+            </div>
+            
+            <!-- Step 2 / Success -->
+            <div id="modal-step-success" class="hidden p-8 text-center">
+                <div class="mx-auto w-20 h-20 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-6">
+                    <i class="fa-solid fa-check-circle text-6xl"></i>
+                </div>
+                
+                <h3 class="font-display text-3xl tracking-tight font-semibold">Félicitations, Laura !</h3>
+                <p class="mt-2 text-emerald-600 font-medium">Votre compte a été ouvert avec succès.</p>
+                
+                <div class="my-8 bg-emerald-50 border border-emerald-100 p-5 rounded-3xl text-left text-sm">
+                    <div class="flex justify-between py-1">
+                        <span class="text-emerald-700">Temps d'ouverture</span>
+                        <span class="font-mono font-semibold">4 min 19 s</span>
+                    </div>
+                    <div class="flex justify-between py-1 border-t border-emerald-100 mt-2 pt-2">
+                        <span class="text-emerald-700">Votre IBAN</span>
+                        <span class="font-mono font-semibold">FR76 1234 5678 9012 3456 78</span>
+                    </div>
+                    <div class="flex justify-between py-1">
+                        <span class="text-emerald-700">Carte virtuelle</span>
+                        <span class="font-semibold">Activée immédiatement</span>
+                    </div>
+                </div>
+                
+                <div class="text-xs text-slate-500 mb-6">Un email de confirmation a été envoyé à laura.kouame@email.com</div>
+                
+                <div class="flex flex-col gap-y-3">
+                    <button onclick="downloadApp()" 
+                            class="py-4 bg-emerald-600 hover:bg-emerald-700 transition text-white font-semibold rounded-2xl flex items-center justify-center gap-x-2">
+                        <i class="fa-solid fa-mobile-screen-button"></i> 
+                        <span>Télécharger l'application Lunoa</span>
+                    </button>
+                    
+                    <button onclick="hideAccountModal()" 
+                            class="py-4 text-sm font-medium text-slate-600 hover:text-slate-800">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="login-modal" onclick="if (event.target.id === 'login-modal') hideLoginModal()" class="hidden fixed inset-0 bg-black/70 z-[70] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-sm rounded-3xl p-8 shadow-2xl">
+            <div class="text-center mb-6">
+                <div class="mx-auto w-14 h-14 bg-gradient-to-br from-sky-500 to-teal-500 rounded-2xl flex items-center justify-center mb-4">
+                    <span class="text-white text-3xl font-black">L</span>
+                </div>
+                <h3 class="font-display text-2xl font-semibold">Bienvenue sur Lunoa</h3>
+                <p class="text-sm text-slate-500 mt-1">Connectez-vous à votre espace client</p>
+            </div>
+            
+            <div class="space-y-4">
+                <div>
+                    <label class="text-xs font-medium text-slate-500">Email ou numéro de téléphone</label>
+                    <input type="text" value="laura.kouame@email.com" class="mt-1 w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm">
+                </div>
+                <div>
+                    <label class="text-xs font-medium text-slate-500">Mot de passe</label>
+                    <input type="password" value="demo2026" class="mt-1 w-full border border-slate-300 rounded-2xl px-4 py-3 text-sm">
+                </div>
+            </div>
+            
+            <button onclick="loginUser()" 
+                    class="mt-6 w-full py-4 bg-slate-900 hover:bg-black text-white font-semibold rounded-2xl transition">Se connecter</button>
+            
+            <div class="text-center mt-5">
+                <a href="#" class="text-xs text-sky-600 hover:underline">Mot de passe oublié ?</a>
+            </div>
+            
+            <div class="text-center text-xs text-slate-400 mt-8">Pas encore de compte ? 
+                <button onclick="hideLoginModal(); showAccountModal()" class="text-sky-600 font-medium hover:underline">Ouvrir un compte</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" onclick="if (event.target.id === 'contact-modal') hideContactModal()" class="hidden fixed inset-0 bg-black/70 z-[70] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-md rounded-3xl p-8">
+            <h3 class="font-display text-2xl font-semibold mb-1">Contactez-nous</h3>
+            <p class="text-sm text-slate-500 mb-6">Nous vous répondrons dans les plus brefs délais.</p>
+            
+            <div class="space-y-4">
+                <div>
+                    <label class="text-xs font-semibold text-slate-500">Votre nom</label>
+                    <input type="text" value="Laura Kouamé" class="w-full border border-slate-200 rounded-2xl px-4 py-[13px] text-sm mt-1">
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500">Email</label>
+                    <input type="email" value="laura.kouame@email.com" class="w-full border border-slate-200 rounded-2xl px-4 py-[13px] text-sm mt-1">
+                </div>
+                <div>
+                    <label class="text-xs font-semibold text-slate-500">Message</label>
+                    <textarea class="w-full border border-slate-200 rounded-2xl px-4 py-3 text-sm mt-1 h-28" placeholder="Bonjour, j'aimerais en savoir plus sur..."></textarea>
+                </div>
+            </div>
+            
+            <div class="flex gap-x-3 mt-6">
+                <button onclick="hideContactModal()" class="flex-1 py-3.5 rounded-2xl border text-sm font-medium">Annuler</button>
+                <button onclick="submitContactForm()" class="flex-1 py-3.5 bg-sky-600 hover:bg-sky-700 text-white rounded-2xl text-sm font-semibold">Envoyer le message</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Tailwind script
+        function initializeTailwind() {
+            document.documentElement.style.setProperty('--accent', '#0EA5E9');
+        }
+        
+        // Mobile menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+        
+        // Language switch (demo)
+        function switchLanguage(lang) {
+            if (lang === 'en') {
+                alert("La version anglaise complète est disponible sur demande. Le site reste en français pour le moment.");
+            } else {
+                // already in French
+            }
+        }
+        
+        // Account modal
+        let currentModal = null;
+        
+        function showAccountModal() {
+            const modal = document.getElementById('account-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Reset to step 1
+            document.getElementById('modal-step-1').classList.remove('hidden');
+            document.getElementById('modal-step-success').classList.add('hidden');
+            currentModal = modal;
+        }
+        
+        function hideAccountModal() {
+            const modal = document.getElementById('account-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        function submitAccountForm() {
+            const step1 = document.getElementById('modal-step-1');
+            const success = document.getElementById('modal-step-success');
+            
+            // Simulate processing
+            step1.style.transition = 'opacity 0.2s';
+            step1.style.opacity = '0.3';
+            
+            setTimeout(() => {
+                step1.classList.add('hidden');
+                step1.style.opacity = '1';
+                success.classList.remove('hidden');
+                
+                // Optional: trigger confetti
+                launchConfetti();
+            }, 850);
+        }
+        
+        function launchConfetti() {
+            const colors = ['#0EA5E9', '#14B8A6', '#6366F1'];
+            for (let i = 0; i < 45; i++) {
+                setTimeout(() => {
+                    const conf = document.createElement('div');
+                    conf.style.position = 'fixed';
+                    conf.style.zIndex = '99999';
+                    conf.style.left = Math.random() * window.innerWidth + 'px';
+                    conf.style.top = '-20px';
+                    conf.style.width = '8px';
+                    conf.style.height = '8px';
+                    conf.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+                    conf.style.background = colors[Math.floor(Math.random() * colors.length)];
+                    conf.style.opacity = Math.random() + 0.6;
+                    document.body.appendChild(conf);
+                    
+                    const duration = Math.random() * 2800 + 2200;
+                    const angle = Math.random() * 70 + 30;
+                    
+                    conf.animate([
+                        { transform: `translateY(0) rotate(0deg)`, opacity: conf.style.opacity },
+                        { transform: `translateY(${window.innerHeight + 100}px) rotate(${angle * 4}deg)`, opacity: 0 }
+                    ], {
+                        duration: duration,
+                        easing: 'cubic-bezier(0.25, 0.1, 0.25, 1)'
+                    }).onfinish = () => conf.remove();
+                }, i * 1.5);
+            }
+        }
+        
+        function downloadApp() {
+            const btns = event.currentTarget;
+            alert("Merci ! L'application Lunoa est disponible sur l'App Store et Google Play. (Lien de téléchargement fictif dans cette démo)");
+            hideAccountModal();
+        }
+        
+        // Login modal
+        function showLoginModal() {
+            const modal = document.getElementById('login-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        
+        function hideLoginModal() {
+            const modal = document.getElementById('login-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        function loginUser() {
+            const modal = document.getElementById('login-modal');
+            modal.innerHTML = `
+                <div class="bg-white w-full max-w-sm rounded-3xl p-8 text-center">
+                    <div class="mx-auto w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mb-5">
+                        <i class="fa-solid fa-check text-4xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-xl">Connexion réussie !</h3>
+                    <p class="text-sm text-slate-500 mt-2">Bienvenue sur votre espace client Lunoa.</p>
+                    
+                    <div class="mt-8">
+                        <button onclick="window.location.reload()" 
+                                class="w-full py-3.5 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold rounded-2xl text-sm">
+                            Accéder à mon tableau de bord
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+            setTimeout(() => {
+                // In real app would redirect to dashboard
+            }, 2200);
+        }
+        
+        // Contact modal
+        function showContactModal() {
+            const modal = document.getElementById('contact-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        
+        function hideContactModal() {
+            const modal = document.getElementById('contact-modal');
+            modal.classList.remove('flex');
+            modal.classList.add('hidden');
+        }
+        
+        function submitContactForm() {
+            const modalContent = document.getElementById('contact-modal').querySelector('div');
+            modalContent.innerHTML = `
+                <div class="text-center py-6">
+                    <i class="fa-solid fa-check-circle text-emerald-500 text-6xl mb-5"></i>
+                    <h3 class="font-semibold text-2xl">Message envoyé !</h3>
+                    <p class="mt-3 text-sm text-slate-600">Merci. Un conseiller vous contactera très prochainement.</p>
+                    <button onclick="hideContactModal()" class="mt-8 px-8 py-3 text-sm font-semibold border rounded-2xl">Fermer</button>
+                </div>
+            `;
+        }
+        
+        // Card selection
+        function selectCard(cardName, price) {
+            const modal = document.getElementById('account-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            
+            // Pre-select the card
+            setTimeout(() => {
+                const select = document.getElementById('card-type');
+                if (select) {
+                    for (let i = 0; i < select.options.length; i++) {
+                        if (select.options[i].text.includes(cardName)) {
+                            select.selectedIndex = i;
+                            break;
+                        }
+                    }
+                }
+            }, 300);
+        }
+        
+        // Fake locations modal
+        function showLocationsModal() {
+            const modalHTML = `
+                <div class="fixed inset-0 bg-black/70 z-[80] flex items-center justify-center p-4" onclick="this.remove()">
+                    <div onclick="event.stopImmediatePropagation()" class="bg-white w-full max-w-lg rounded-3xl p-8">
+                        <h3 class="font-display text-2xl font-semibold mb-1">Trouver un point partenaire</h3>
+                        <p class="text-sm text-slate-500 mb-6">Plus de 8 000 points à travers l'Europe</p>
+                        
+                        <div class="relative mb-5">
+                            <input type="text" placeholder="Rechercher une ville ou un code postal..." 
+                                   class="w-full border border-slate-300 rounded-2xl pl-11 py-3 text-sm" value="Cotonou, Bénin">
+                            <i class="fa-solid fa-search absolute left-4 top-4 text-slate-400"></i>
+                        </div>
+                        
+                        <div class="text-xs uppercase tracking-widest font-semibold text-slate-400 mb-3 px-1">RÉSULTATS PROCHES</div>
+                        
+                        <div class="space-y-3 text-sm">
+                            <div class="flex justify-between items-center p-4 border border-emerald-200 bg-emerald-50 rounded-2xl">
+                                <div>
+                                    <div class="font-medium">Point Partenaire Lunoa • Cotonou Centre</div>
+                                    <div class="text-xs text-emerald-700">2.4 km • Ouvert jusqu'à 19h</div>
+                                </div>
+                                <button class="text-xs px-4 py-1.5 bg-emerald-600 text-white rounded-2xl font-medium">Itinéraire</button>
+                            </div>
+                            
+                            <div class="flex justify-between items-center p-4 border rounded-2xl">
+                                <div>
+                                    <div class="font-medium">Agence Lunoa • Cotonou Marina</div>
+                                    <div class="text-xs text-slate-500">4.1 km • Ouvert 24/7 (ATM)</div>
+                                </div>
+                                <button class="text-xs px-4 py-1.5 border border-slate-300 rounded-2xl font-medium">Itinéraire</button>
+                            </div>
+                        </div>
+                        
+                        <div class="text-center mt-6">
+                            <button onclick="this.closest('.fixed').remove()" class="text-sm text-sky-600 font-medium">Voir tous les points sur la carte →</button>
+                        </div>
+                    </div>
+                </div>
+            `;
+            document.body.insertAdjacentHTML('beforeend', modalHTML);
+        }
+        
+        // Keyboard escape support
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "Escape") {
+                const modals = document.querySelectorAll('.fixed.inset-0:not(.hidden)');
+                if (modals.length > 0) {
+                    modals[modals.length - 1].remove();
+                }
+            }
+        });
+        
+        // Initialize everything
+        function init() {
+            initializeTailwind();
+            
+            // Smooth scroll for nav links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        e.preventDefault();
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                });
+            });
+            
+            // Optional: animate stats on scroll (simple version)
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        // Could add number counting animation here if wanted
+                        observer.disconnect();
+                    }
+                });
+            });
+            
+            console.log('%c[Lunoa Clone] Site initialisé avec succès. Version démo interactive.', 'color:#64748b');
+        }
+        
+        window.onload = init;
+    </script>
+</body>
+</html>
